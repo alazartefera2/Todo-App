@@ -31,7 +31,7 @@ function Todo(){
                     <button
                      className='add-btn'
                      onClick={addTask}>
-                        Add
+                        Adds
                     </button>
             </div>
             <ol>
