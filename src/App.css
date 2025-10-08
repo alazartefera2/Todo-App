@@ -1,0 +1,51 @@
+.to-do-list{
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+
+}
+h1{
+  font-size:4rem;
+}
+button{
+  font-size:1.7rem
+  font-weight:bold;
+  padding:10px 20px;
+  font-color:white;
+  border-radius:5px;
+  color:white;
+  border:none;
+  cursor:pointer;
+  transition:background-color 0.5s ease;
+
+}
+.add-btn{
+  background-color:blue;
+}
+.add-btn:hover{
+  background-color:darkblue;
+}
+.delete-btn{
+  background-color:red;
+}
+.delete-btn:hover{
+  background-color:darkred;
+}
+.move-btn{
+  background-color:green;
+}
+.move-btn:hover{
+  background-color:darkgreen;
+}
+input[type="text"]{
+  font-size:1.6rem;
+  padding:10px;
+  width:200px;
+  border-radius:5px;
+  border:2px solid #ccc;
+  margin-right:10px;
+}
+ol{
+  padding:0;
+}
+
